@@ -23,6 +23,8 @@ I believe these projects have prepared me to understand and participate in real-
 
 I used Generative AI during this course to support my learning and improve my understanding of the concepts covered in the projects. It was particularly helpful when I needed simpler explanations of machine learning algorithms, assistance understanding Python syntax, or guidance with troubleshooting errors in Google Colab. I also used AI to explore the differences between algorithms and better understand their possible applications. Rather than treating AI-generated content as a final answer, I used the information as a reference and reviewed the code and explanations to understand how they applied to my assignments. I personally worked with the notebooks, ran the code, and examined the outputs to connect the concepts with their practical implementation. This helped me use Generative AI as a learning resource while continuing to develop my independent technical knowledge.<br>
 <br>
+
+
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
@@ -31,6 +33,7 @@ Project 4 Chapter 6: Decision Trees<br>
 Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
+
 
 Link to the Project Notebooks:<br> 
 [Link to Project on Google] (https://drive.google.com/drive/folders/1dvSsvCG_JPXlLmtzTvF7z-LGkDln0I4C?usp=drive_link)
