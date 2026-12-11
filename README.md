@@ -5,7 +5,7 @@ Applied AI for Business Learning Portfolio – Hands-On Projects
 Applied AI Solutions for Business and Technology<br>
 **Snehith Gadde**<br>
 <br>
-# Course Reflection – Applied AI Solutions for Business and Technology<br>
+# Course Reflection:<br>
 
 ### 1. What I Learned Across All Modules<br>
 
